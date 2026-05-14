@@ -1,0 +1,14 @@
+FROM apache/airflow:2.7.2-python3.10
+
+USER root
+
+RUN apt-get update && apt-get install -y \
+    default-jre net-tools lsof vim procps \
+    && apt-get clean && rm -rf /var/lib/apt/lists/*
+
+ENV JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64
+ENV PATH=$PATH:$JAVA_HOME/bin
+
+RUN pip install --no-cache-dir pyspark==3.4.4 cassandra-driver plotly
+
+USER airflow

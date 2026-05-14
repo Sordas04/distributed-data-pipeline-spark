@@ -1,0 +1,27 @@
+[2025-06-10T23:40:01.556+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: spark_cassandra_bikes_dag.run_spark_bike_job scheduled__2025-06-10T23:38:00+00:00 [queued]>
+[2025-06-10T23:40:01.562+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: spark_cassandra_bikes_dag.run_spark_bike_job scheduled__2025-06-10T23:38:00+00:00 [queued]>
+[2025-06-10T23:40:01.562+0000] {taskinstance.py:1361} INFO - Starting attempt 1 of 2
+[2025-06-10T23:40:01.572+0000] {taskinstance.py:1382} INFO - Executing <Task(BashOperator): run_spark_bike_job> on 2025-06-10 23:38:00+00:00
+[2025-06-10T23:40:01.577+0000] {standard_task_runner.py:57} INFO - Started process 309 to run task
+[2025-06-10T23:40:01.579+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'spark_cassandra_bikes_dag', 'run_spark_bike_job', 'scheduled__2025-06-10T23:38:00+00:00', '--job-id', '11', '--raw', '--subdir', 'DAGS_FOLDER/spark_cassandra_bikes_dag.py', '--cfg-path', '/tmp/tmpcej9xtzm']
+[2025-06-10T23:40:01.582+0000] {standard_task_runner.py:85} INFO - Job 11: Subtask run_spark_bike_job
+[2025-06-10T23:40:01.620+0000] {task_command.py:416} INFO - Running <TaskInstance: spark_cassandra_bikes_dag.run_spark_bike_job scheduled__2025-06-10T23:38:00+00:00 [running]> on host 782c006a1f7b
+[2025-06-10T23:40:01.672+0000] {taskinstance.py:1662} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='spark_cassandra_bikes_dag' AIRFLOW_CTX_TASK_ID='run_spark_bike_job' AIRFLOW_CTX_EXECUTION_DATE='2025-06-10T23:38:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-06-10T23:38:00+00:00'
+[2025-06-10T23:40:01.674+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-06-10T23:40:01.675+0000] {subprocess.py:75} INFO - Running command: ['/bin/bash', '-c', 'python3 /opt/***/scripts/spark_cassandra_bikes.py']
+[2025-06-10T23:40:01.684+0000] {subprocess.py:86} INFO - Output:
+[2025-06-10T23:40:09.725+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2025-06-10T23:40:09.725+0000] {subprocess.py:93} INFO -   File "/opt/***/scripts/spark_cassandra_bikes.py", line 6, in <module>
+[2025-06-10T23:40:09.732+0000] {subprocess.py:93} INFO -     cluster = Cluster(["cassandra"])  # usa el nombre del servicio del contenedor
+[2025-06-10T23:40:09.733+0000] {subprocess.py:93} INFO -   File "cassandra/cluster.py", line 1231, in cassandra.cluster.Cluster.__init__
+[2025-06-10T23:40:09.741+0000] {subprocess.py:93} INFO - cassandra.UnresolvableContactPoints: {}
+[2025-06-10T23:40:09.833+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2025-06-10T23:40:09.841+0000] {taskinstance.py:1937} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/bash.py", line 210, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2025-06-10T23:40:09.844+0000] {taskinstance.py:1400} INFO - Marking task as UP_FOR_RETRY. dag_id=spark_cassandra_bikes_dag, task_id=run_spark_bike_job, execution_date=20250610T233800, start_date=20250610T234001, end_date=20250610T234009
+[2025-06-10T23:40:09.856+0000] {standard_task_runner.py:104} ERROR - Failed to execute job 11 for task run_spark_bike_job (Bash command failed. The command returned a non-zero exit code 1.; 309)
+[2025-06-10T23:40:09.889+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 1
+[2025-06-10T23:40:09.899+0000] {taskinstance.py:2778} INFO - 0 downstream tasks scheduled from follow-on schedule check

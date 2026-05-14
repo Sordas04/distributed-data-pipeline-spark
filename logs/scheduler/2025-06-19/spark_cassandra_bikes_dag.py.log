@@ -1,0 +1,795 @@
+[2025-06-19T18:16:25.707+0000] {processor.py:157} INFO - Started process (PID=66) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:16:25.709+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:16:25.712+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:16:25.711+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:16:25.809+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:16:26.403+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:16:26.403+0000] {manager.py:499} INFO - Created Permission View: %s
+[2025-06-19T18:16:26.427+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:16:26.426+0000] {manager.py:499} INFO - Created Permission View: %s
+[2025-06-19T18:16:26.444+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:16:26.444+0000] {manager.py:499} INFO - Created Permission View: %s
+[2025-06-19T18:16:26.447+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:16:26.446+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:16:26.476+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:16:26.476+0000] {dag.py:2963} INFO - Creating ORM DAG for spark_cassandra_bikes_dag
+[2025-06-19T18:16:26.501+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:16:26.500+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:14:00+00:00, run_after=2025-06-19T18:16:00+00:00
+[2025-06-19T18:16:26.542+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.846 seconds
+[2025-06-19T18:16:57.209+0000] {processor.py:157} INFO - Started process (PID=130) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:16:57.210+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:16:57.213+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:16:57.212+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:16:57.257+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:16:57.299+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:16:57.298+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:16:57.350+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:16:57.350+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:14:00+00:00, run_after=2025-06-19T18:16:00+00:00
+[2025-06-19T18:16:57.389+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.185 seconds
+[2025-06-19T18:17:27.612+0000] {processor.py:157} INFO - Started process (PID=186) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:17:27.613+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:17:27.615+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:17:27.614+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:17:27.643+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:17:27.675+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:17:27.674+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:17:27.713+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:17:27.713+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:14:00+00:00, run_after=2025-06-19T18:16:00+00:00
+[2025-06-19T18:17:27.743+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.136 seconds
+[2025-06-19T18:17:57.929+0000] {processor.py:157} INFO - Started process (PID=241) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:17:57.931+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:17:57.932+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:17:57.932+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:17:57.995+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:17:58.049+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:17:58.049+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:17:58.080+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:17:58.079+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:14:00+00:00, run_after=2025-06-19T18:16:00+00:00
+[2025-06-19T18:17:58.117+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.192 seconds
+[2025-06-19T18:18:28.239+0000] {processor.py:157} INFO - Started process (PID=296) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:18:28.240+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:18:28.241+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:18:28.241+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:18:28.267+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:18:28.297+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:18:28.297+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:18:28.332+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:18:28.332+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:16:00+00:00, run_after=2025-06-19T18:18:00+00:00
+[2025-06-19T18:18:28.362+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.128 seconds
+[2025-06-19T18:18:58.659+0000] {processor.py:157} INFO - Started process (PID=351) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:18:58.660+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:18:58.661+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:18:58.661+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:18:58.682+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:18:58.710+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:18:58.709+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:18:58.740+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:18:58.740+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:16:00+00:00, run_after=2025-06-19T18:18:00+00:00
+[2025-06-19T18:18:58.764+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.109 seconds
+[2025-06-19T18:19:28.859+0000] {processor.py:157} INFO - Started process (PID=406) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:19:28.860+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:19:28.862+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:19:28.862+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:19:28.890+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:19:28.921+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:19:28.920+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:19:28.955+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:19:28.955+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:16:00+00:00, run_after=2025-06-19T18:18:00+00:00
+[2025-06-19T18:19:28.983+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.130 seconds
+[2025-06-19T18:19:59.227+0000] {processor.py:157} INFO - Started process (PID=462) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:19:59.228+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:19:59.230+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:19:59.230+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:19:59.265+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:19:59.301+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:19:59.301+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:19:59.337+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:19:59.337+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:16:00+00:00, run_after=2025-06-19T18:18:00+00:00
+[2025-06-19T18:19:59.371+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.150 seconds
+[2025-06-19T18:20:29.526+0000] {processor.py:157} INFO - Started process (PID=517) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:20:29.527+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:20:29.531+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:20:29.530+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:20:29.580+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:20:29.640+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:20:29.640+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:20:29.683+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:20:29.683+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:18:00+00:00, run_after=2025-06-19T18:20:00+00:00
+[2025-06-19T18:20:29.731+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.212 seconds
+[2025-06-19T18:20:59.911+0000] {processor.py:157} INFO - Started process (PID=572) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:20:59.912+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:20:59.913+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:20:59.913+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:20:59.939+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:20:59.971+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:20:59.971+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:21:00.004+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:21:00.004+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:18:00+00:00, run_after=2025-06-19T18:20:00+00:00
+[2025-06-19T18:21:00.040+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.134 seconds
+[2025-06-19T18:21:30.231+0000] {processor.py:157} INFO - Started process (PID=627) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:21:30.232+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:21:30.234+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:21:30.233+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:21:30.260+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:21:30.287+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:21:30.287+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:21:30.318+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:21:30.318+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:18:00+00:00, run_after=2025-06-19T18:20:00+00:00
+[2025-06-19T18:21:30.349+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.122 seconds
+[2025-06-19T18:22:00.476+0000] {processor.py:157} INFO - Started process (PID=681) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:22:00.476+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:22:00.478+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:22:00.477+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:22:00.502+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:22:00.530+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:22:00.530+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:22:00.561+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:22:00.560+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:20:00+00:00, run_after=2025-06-19T18:22:00+00:00
+[2025-06-19T18:22:00.589+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.118 seconds
+[2025-06-19T18:22:31.005+0000] {processor.py:157} INFO - Started process (PID=737) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:22:31.006+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:22:31.008+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:22:31.007+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:22:31.035+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:22:31.066+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:22:31.066+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:22:31.095+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:22:31.094+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:20:00+00:00, run_after=2025-06-19T18:22:00+00:00
+[2025-06-19T18:22:31.120+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.120 seconds
+[2025-06-19T18:23:01.405+0000] {processor.py:157} INFO - Started process (PID=792) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:23:01.406+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:23:01.407+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:23:01.407+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:23:01.432+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:23:01.460+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:23:01.460+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:23:01.489+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:23:01.488+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:20:00+00:00, run_after=2025-06-19T18:22:00+00:00
+[2025-06-19T18:23:01.512+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.111 seconds
+[2025-06-19T18:23:31.851+0000] {processor.py:157} INFO - Started process (PID=847) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:23:31.852+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:23:31.854+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:23:31.853+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:23:31.881+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:23:31.910+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:23:31.910+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:23:31.939+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:23:31.939+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:20:00+00:00, run_after=2025-06-19T18:22:00+00:00
+[2025-06-19T18:23:31.963+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.116 seconds
+[2025-06-19T18:24:02.108+0000] {processor.py:157} INFO - Started process (PID=903) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:24:02.109+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:24:02.111+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:24:02.111+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:24:02.148+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:24:02.177+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:24:02.176+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:24:02.206+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:24:02.205+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:22:00+00:00, run_after=2025-06-19T18:24:00+00:00
+[2025-06-19T18:24:02.232+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.130 seconds
+[2025-06-19T18:24:32.495+0000] {processor.py:157} INFO - Started process (PID=958) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:24:32.496+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:24:32.498+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:24:32.498+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:24:32.525+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:24:32.552+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:24:32.551+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:24:32.580+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:24:32.580+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:22:00+00:00, run_after=2025-06-19T18:24:00+00:00
+[2025-06-19T18:24:32.608+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.117 seconds
+[2025-06-19T18:25:03.009+0000] {processor.py:157} INFO - Started process (PID=1013) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:25:03.010+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:25:03.013+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:25:03.012+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:25:03.051+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:25:03.088+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:25:03.088+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:25:03.126+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:25:03.126+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:22:00+00:00, run_after=2025-06-19T18:24:00+00:00
+[2025-06-19T18:25:03.157+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.154 seconds
+[2025-06-19T18:25:33.277+0000] {processor.py:157} INFO - Started process (PID=1069) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:25:33.278+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:25:33.280+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:25:33.280+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:25:33.317+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:25:33.350+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:25:33.349+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:25:33.381+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:25:33.381+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:22:00+00:00, run_after=2025-06-19T18:24:00+00:00
+[2025-06-19T18:25:33.409+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.139 seconds
+[2025-06-19T18:26:03.708+0000] {processor.py:157} INFO - Started process (PID=1125) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:26:03.709+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:26:03.711+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:26:03.711+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:26:03.743+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:26:03.781+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:26:03.781+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:26:03.838+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:26:03.837+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:24:00+00:00, run_after=2025-06-19T18:26:00+00:00
+[2025-06-19T18:26:03.891+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.189 seconds
+[2025-06-19T18:26:34.101+0000] {processor.py:157} INFO - Started process (PID=1182) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:26:34.103+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:26:34.104+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:26:34.103+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:26:34.127+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:26:34.157+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:26:34.156+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:26:34.187+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:26:34.187+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:26:00+00:00, run_after=2025-06-19T18:28:00+00:00
+[2025-06-19T18:26:34.214+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.117 seconds
+[2025-06-19T18:27:04.612+0000] {processor.py:157} INFO - Started process (PID=1236) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:27:04.613+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:27:04.615+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:27:04.615+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:27:04.648+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:27:04.682+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:27:04.682+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:27:04.718+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:27:04.718+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:26:00+00:00, run_after=2025-06-19T18:28:00+00:00
+[2025-06-19T18:27:04.751+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.144 seconds
+[2025-06-19T18:27:34.949+0000] {processor.py:157} INFO - Started process (PID=1292) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:27:34.950+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:27:34.952+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:27:34.951+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:27:34.977+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:27:35.011+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:27:35.010+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:27:35.041+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:27:35.041+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:26:00+00:00, run_after=2025-06-19T18:28:00+00:00
+[2025-06-19T18:27:35.063+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.118 seconds
+[2025-06-19T18:28:05.238+0000] {processor.py:157} INFO - Started process (PID=1347) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:28:05.239+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:28:05.241+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:28:05.240+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:28:05.268+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:28:05.297+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:28:05.297+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:28:05.339+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:28:05.338+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:28:00+00:00, run_after=2025-06-19T18:30:00+00:00
+[2025-06-19T18:28:05.372+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.138 seconds
+[2025-06-19T18:28:35.524+0000] {processor.py:157} INFO - Started process (PID=1400) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:28:35.525+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:28:35.526+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:28:35.526+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:28:35.550+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:28:35.576+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:28:35.576+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:28:35.611+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:28:35.611+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:28:00+00:00, run_after=2025-06-19T18:30:00+00:00
+[2025-06-19T18:28:35.637+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.118 seconds
+[2025-06-19T18:29:05.745+0000] {processor.py:157} INFO - Started process (PID=1455) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:29:05.746+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:29:05.752+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:29:05.752+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:29:05.774+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:29:05.800+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:29:05.799+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:29:05.830+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:29:05.830+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:28:00+00:00, run_after=2025-06-19T18:30:00+00:00
+[2025-06-19T18:29:05.861+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.120 seconds
+[2025-06-19T18:29:36.202+0000] {processor.py:157} INFO - Started process (PID=1510) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:29:36.207+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:29:36.208+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:29:36.208+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:29:36.233+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:29:36.258+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:29:36.258+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:29:36.288+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:29:36.288+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:28:00+00:00, run_after=2025-06-19T18:30:00+00:00
+[2025-06-19T18:29:36.313+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.116 seconds
+[2025-06-19T18:30:06.875+0000] {processor.py:157} INFO - Started process (PID=1565) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:30:06.877+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:30:06.881+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:30:06.880+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:30:06.949+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:30:06.996+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:30:06.995+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:30:07.060+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:30:07.060+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:30:00+00:00, run_after=2025-06-19T18:32:00+00:00
+[2025-06-19T18:30:07.112+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.251 seconds
+[2025-06-19T18:30:37.725+0000] {processor.py:157} INFO - Started process (PID=1620) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:30:37.726+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:30:37.727+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:30:37.726+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:30:37.754+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:30:37.784+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:30:37.784+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:30:37.818+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:30:37.818+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:30:00+00:00, run_after=2025-06-19T18:32:00+00:00
+[2025-06-19T18:30:37.854+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.134 seconds
+[2025-06-19T18:31:08.424+0000] {processor.py:157} INFO - Started process (PID=1676) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:31:08.425+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:31:08.426+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:31:08.426+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:31:08.456+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:31:08.485+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:31:08.484+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:31:08.517+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:31:08.516+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:30:00+00:00, run_after=2025-06-19T18:32:00+00:00
+[2025-06-19T18:31:08.545+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.127 seconds
+[2025-06-19T18:31:39.116+0000] {processor.py:157} INFO - Started process (PID=1732) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:31:39.117+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:31:39.118+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:31:39.118+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:31:39.141+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:31:39.165+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:31:39.165+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:31:39.195+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:31:39.195+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:30:00+00:00, run_after=2025-06-19T18:32:00+00:00
+[2025-06-19T18:31:39.220+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.108 seconds
+[2025-06-19T18:32:09.295+0000] {processor.py:157} INFO - Started process (PID=1787) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:32:09.296+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:32:09.297+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:32:09.297+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:32:09.322+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:32:09.351+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:32:09.350+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:32:09.384+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:32:09.384+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:32:00+00:00, run_after=2025-06-19T18:34:00+00:00
+[2025-06-19T18:32:09.415+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.125 seconds
+[2025-06-19T18:32:39.620+0000] {processor.py:157} INFO - Started process (PID=1842) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:32:39.621+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:32:39.622+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:32:39.622+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:32:39.648+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:32:39.677+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:32:39.677+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:32:39.707+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:32:39.707+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:32:00+00:00, run_after=2025-06-19T18:34:00+00:00
+[2025-06-19T18:32:39.734+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.119 seconds
+[2025-06-19T18:33:10.119+0000] {processor.py:157} INFO - Started process (PID=1897) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:33:10.120+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:33:10.122+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:33:10.121+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:33:10.147+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:33:10.177+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:33:10.177+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:33:10.211+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:33:10.211+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:32:00+00:00, run_after=2025-06-19T18:34:00+00:00
+[2025-06-19T18:33:10.238+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.123 seconds
+[2025-06-19T18:33:41.147+0000] {processor.py:157} INFO - Started process (PID=1952) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:33:41.148+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:33:41.149+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:33:41.149+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:33:41.188+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:33:41.225+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:33:41.225+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:33:41.257+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:33:41.257+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:32:00+00:00, run_after=2025-06-19T18:34:00+00:00
+[2025-06-19T18:33:41.286+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.144 seconds
+[2025-06-19T18:34:11.874+0000] {processor.py:157} INFO - Started process (PID=2007) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:34:11.876+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:34:11.880+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:34:11.879+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:34:11.936+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:34:11.981+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:34:11.980+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:34:12.039+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:34:12.038+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:34:00+00:00, run_after=2025-06-19T18:36:00+00:00
+[2025-06-19T18:34:12.337+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.476 seconds
+[2025-06-19T18:34:43.099+0000] {processor.py:157} INFO - Started process (PID=2062) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:34:43.100+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:34:43.102+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:34:43.101+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:34:43.159+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:34:43.231+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:34:43.231+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:34:43.321+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:34:43.321+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:34:00+00:00, run_after=2025-06-19T18:36:00+00:00
+[2025-06-19T18:34:43.405+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.312 seconds
+[2025-06-19T18:35:13.518+0000] {processor.py:157} INFO - Started process (PID=2118) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:35:13.519+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:35:13.521+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:35:13.521+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:35:13.557+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:35:13.596+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:35:13.596+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:35:13.642+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:35:13.642+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:34:00+00:00, run_after=2025-06-19T18:36:00+00:00
+[2025-06-19T18:35:13.670+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.157 seconds
+[2025-06-19T18:35:43.784+0000] {processor.py:157} INFO - Started process (PID=2173) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:35:43.785+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:35:43.788+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:35:43.787+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:35:43.828+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:35:43.869+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:35:43.869+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:35:44.268+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:35:44.267+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:34:00+00:00, run_after=2025-06-19T18:36:00+00:00
+[2025-06-19T18:35:44.313+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.538 seconds
+[2025-06-19T18:36:14.716+0000] {processor.py:157} INFO - Started process (PID=2227) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:36:14.717+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:36:14.719+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:36:14.718+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:36:14.758+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:36:14.802+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:36:14.802+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:36:14.851+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:36:14.851+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:36:00+00:00, run_after=2025-06-19T18:38:00+00:00
+[2025-06-19T18:36:14.897+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.188 seconds
+[2025-06-19T18:36:45.223+0000] {processor.py:157} INFO - Started process (PID=2283) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:36:45.225+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:36:45.227+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:36:45.226+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:36:45.254+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:36:45.524+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:36:45.524+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:36:45.556+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:36:45.556+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:36:00+00:00, run_after=2025-06-19T18:38:00+00:00
+[2025-06-19T18:36:45.584+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.365 seconds
+[2025-06-19T18:37:15.903+0000] {processor.py:157} INFO - Started process (PID=2338) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:37:15.904+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:37:15.906+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:37:15.905+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:37:15.937+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:37:15.970+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:37:15.970+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:37:16.004+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:37:16.004+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:36:00+00:00, run_after=2025-06-19T18:38:00+00:00
+[2025-06-19T18:37:16.288+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.390 seconds
+[2025-06-19T18:37:46.970+0000] {processor.py:157} INFO - Started process (PID=2393) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:37:46.972+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:37:46.973+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:37:46.973+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:37:47.004+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:37:47.033+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:37:47.033+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:37:47.070+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:37:47.070+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:36:00+00:00, run_after=2025-06-19T18:38:00+00:00
+[2025-06-19T18:37:47.104+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.140 seconds
+[2025-06-19T18:38:17.178+0000] {processor.py:157} INFO - Started process (PID=2448) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:38:17.179+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:38:17.181+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:38:17.180+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:38:17.207+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:38:17.237+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:38:17.237+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:38:17.494+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:38:17.494+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:38:00+00:00, run_after=2025-06-19T18:40:00+00:00
+[2025-06-19T18:38:17.535+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.362 seconds
+[2025-06-19T18:38:47.675+0000] {processor.py:157} INFO - Started process (PID=2503) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:38:47.677+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:38:47.678+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:38:47.678+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:38:47.715+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:38:47.747+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:38:47.747+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:38:47.786+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:38:47.786+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:38:00+00:00, run_after=2025-06-19T18:40:00+00:00
+[2025-06-19T18:38:47.882+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.214 seconds
+[2025-06-19T18:39:18.126+0000] {processor.py:157} INFO - Started process (PID=2558) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:39:18.127+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:39:18.128+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:39:18.128+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:39:18.154+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:39:18.179+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:39:18.179+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:39:18.209+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:39:18.209+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:38:00+00:00, run_after=2025-06-19T18:40:00+00:00
+[2025-06-19T18:39:18.235+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.114 seconds
+[2025-06-19T18:39:48.372+0000] {processor.py:157} INFO - Started process (PID=2614) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:39:48.374+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:39:48.376+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:39:48.375+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:39:48.414+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:39:48.445+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:39:48.445+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:39:48.479+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:39:48.479+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:38:00+00:00, run_after=2025-06-19T18:40:00+00:00
+[2025-06-19T18:39:48.507+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.141 seconds
+[2025-06-19T18:40:18.857+0000] {processor.py:157} INFO - Started process (PID=2670) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:40:18.858+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:40:18.859+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:40:18.859+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:40:18.884+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:40:18.912+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:40:18.912+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:40:18.943+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:40:18.943+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:40:00+00:00, run_after=2025-06-19T18:42:00+00:00
+[2025-06-19T18:40:18.970+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.117 seconds
+[2025-06-19T18:40:49.066+0000] {processor.py:157} INFO - Started process (PID=2725) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:40:49.067+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:40:49.068+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:40:49.068+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:40:49.093+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:40:49.126+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:40:49.125+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:40:49.155+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:40:49.155+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:40:00+00:00, run_after=2025-06-19T18:42:00+00:00
+[2025-06-19T18:40:49.180+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.118 seconds
+[2025-06-19T18:41:19.270+0000] {processor.py:157} INFO - Started process (PID=2780) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:41:19.271+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:41:19.272+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:41:19.272+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:41:19.295+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:41:19.325+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:41:19.324+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:41:19.352+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:41:19.352+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:40:00+00:00, run_after=2025-06-19T18:42:00+00:00
+[2025-06-19T18:41:19.382+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.117 seconds
+[2025-06-19T18:41:49.980+0000] {processor.py:157} INFO - Started process (PID=2835) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:41:49.981+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:41:49.982+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:41:49.982+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:41:50.009+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:41:50.046+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:41:50.045+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:41:50.076+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:41:50.076+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:40:00+00:00, run_after=2025-06-19T18:42:00+00:00
+[2025-06-19T18:41:50.103+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.128 seconds
+[2025-06-19T18:42:20.294+0000] {processor.py:157} INFO - Started process (PID=2890) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:42:20.296+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:42:20.297+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:42:20.297+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:42:20.336+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:42:20.373+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:42:20.373+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:42:20.409+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:42:20.409+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:42:00+00:00, run_after=2025-06-19T18:44:00+00:00
+[2025-06-19T18:42:20.438+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.150 seconds
+[2025-06-19T18:42:50.607+0000] {processor.py:157} INFO - Started process (PID=2945) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:42:50.608+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:42:50.610+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:42:50.610+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:42:50.636+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:42:50.661+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:42:50.661+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:42:50.690+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:42:50.690+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:42:00+00:00, run_after=2025-06-19T18:44:00+00:00
+[2025-06-19T18:42:50.716+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.114 seconds
+[2025-06-19T18:43:21.048+0000] {processor.py:157} INFO - Started process (PID=3000) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:43:21.049+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:43:21.051+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:43:21.051+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:43:21.075+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:43:21.104+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:43:21.104+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:43:21.133+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:43:21.133+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:42:00+00:00, run_after=2025-06-19T18:44:00+00:00
+[2025-06-19T18:43:21.159+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.115 seconds
+[2025-06-19T18:43:51.765+0000] {processor.py:157} INFO - Started process (PID=3055) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:43:51.766+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:43:51.768+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:43:51.767+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:43:51.798+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:43:51.828+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:43:51.828+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:43:51.865+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:43:51.865+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:42:00+00:00, run_after=2025-06-19T18:44:00+00:00
+[2025-06-19T18:43:51.892+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.132 seconds
+[2025-06-19T18:44:22.209+0000] {processor.py:157} INFO - Started process (PID=3111) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:44:22.211+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:44:22.213+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:44:22.212+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:44:22.238+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:44:22.264+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:44:22.264+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:44:22.296+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:44:22.295+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:44:00+00:00, run_after=2025-06-19T18:46:00+00:00
+[2025-06-19T18:44:22.319+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.114 seconds
+[2025-06-19T18:44:52.445+0000] {processor.py:157} INFO - Started process (PID=3166) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:44:52.446+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:44:52.448+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:44:52.447+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:44:52.472+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:44:52.497+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:44:52.497+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:44:52.525+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:44:52.525+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:44:00+00:00, run_after=2025-06-19T18:46:00+00:00
+[2025-06-19T18:44:52.563+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.122 seconds
+[2025-06-19T18:45:22.649+0000] {processor.py:157} INFO - Started process (PID=3221) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:45:22.650+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:45:22.651+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:45:22.651+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:45:22.675+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:45:22.700+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:45:22.699+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:45:22.727+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:45:22.727+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:44:00+00:00, run_after=2025-06-19T18:46:00+00:00
+[2025-06-19T18:45:22.753+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.108 seconds
+[2025-06-19T18:45:53.123+0000] {processor.py:157} INFO - Started process (PID=3276) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:45:53.124+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:45:53.125+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:45:53.125+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:45:53.152+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:45:53.182+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:45:53.182+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:45:53.213+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:45:53.212+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:44:00+00:00, run_after=2025-06-19T18:46:00+00:00
+[2025-06-19T18:45:53.241+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.122 seconds
+[2025-06-19T18:46:23.565+0000] {processor.py:157} INFO - Started process (PID=3332) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:46:23.566+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:46:23.568+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:46:23.567+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:46:23.592+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:46:23.619+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:46:23.618+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:46:23.648+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:46:23.648+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:46:00+00:00, run_after=2025-06-19T18:48:00+00:00
+[2025-06-19T18:46:23.673+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.112 seconds
+[2025-06-19T18:46:53.955+0000] {processor.py:157} INFO - Started process (PID=3387) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:46:53.956+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:46:53.958+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:46:53.957+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:46:53.983+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:46:54.014+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:46:54.013+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:46:54.041+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:46:54.041+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:46:00+00:00, run_after=2025-06-19T18:48:00+00:00
+[2025-06-19T18:46:54.066+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.115 seconds
+[2025-06-19T18:47:24.254+0000] {processor.py:157} INFO - Started process (PID=3442) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:47:24.255+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:47:24.257+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:47:24.256+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:47:24.281+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:47:24.307+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:47:24.307+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:47:24.335+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:47:24.335+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:46:00+00:00, run_after=2025-06-19T18:48:00+00:00
+[2025-06-19T18:47:24.361+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.111 seconds
+[2025-06-19T18:47:54.599+0000] {processor.py:157} INFO - Started process (PID=3498) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:47:54.600+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:47:54.602+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:47:54.601+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:47:54.630+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:47:54.655+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:47:54.655+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:47:54.685+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:47:54.685+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:46:00+00:00, run_after=2025-06-19T18:48:00+00:00
+[2025-06-19T18:47:54.714+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.120 seconds
+[2025-06-19T18:48:25.243+0000] {processor.py:157} INFO - Started process (PID=3553) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:48:25.244+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:48:25.245+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:48:25.245+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:48:25.273+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:48:25.298+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:48:25.298+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:48:25.326+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:48:25.326+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:48:00+00:00, run_after=2025-06-19T18:50:00+00:00
+[2025-06-19T18:48:25.351+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.112 seconds
+[2025-06-19T18:48:55.787+0000] {processor.py:157} INFO - Started process (PID=3608) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:48:55.789+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:48:55.790+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:48:55.790+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:48:55.822+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:48:55.849+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:48:55.848+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:48:55.880+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:48:55.879+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:48:00+00:00, run_after=2025-06-19T18:50:00+00:00
+[2025-06-19T18:48:55.905+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.121 seconds
+[2025-06-19T18:49:26.392+0000] {processor.py:157} INFO - Started process (PID=3663) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:49:26.393+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:49:26.394+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:49:26.393+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:49:26.426+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:49:26.455+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:49:26.455+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:49:26.485+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:49:26.485+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:48:00+00:00, run_after=2025-06-19T18:50:00+00:00
+[2025-06-19T18:49:26.513+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.127 seconds
+[2025-06-19T18:49:56.634+0000] {processor.py:157} INFO - Started process (PID=3718) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:49:56.635+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:49:56.636+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:49:56.636+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:49:56.662+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:49:56.690+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:49:56.689+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:49:56.720+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:49:56.720+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:48:00+00:00, run_after=2025-06-19T18:50:00+00:00
+[2025-06-19T18:49:56.747+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.118 seconds
+[2025-06-19T18:50:27.393+0000] {processor.py:157} INFO - Started process (PID=3773) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:50:27.394+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:50:27.396+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:50:27.396+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:50:27.424+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:50:27.452+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:50:27.452+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:50:27.480+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:50:27.480+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:50:00+00:00, run_after=2025-06-19T18:52:00+00:00
+[2025-06-19T18:50:27.508+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.120 seconds
+[2025-06-19T18:50:57.949+0000] {processor.py:157} INFO - Started process (PID=3828) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:50:57.950+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:50:57.952+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:50:57.951+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:50:57.977+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:50:58.002+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:50:58.002+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:50:58.029+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:50:58.029+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:50:00+00:00, run_after=2025-06-19T18:52:00+00:00
+[2025-06-19T18:50:58.053+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.108 seconds
+[2025-06-19T18:51:28.113+0000] {processor.py:157} INFO - Started process (PID=3883) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:51:28.113+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:51:28.115+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:51:28.114+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:51:28.137+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:51:28.162+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:51:28.162+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:51:28.188+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:51:28.188+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:50:00+00:00, run_after=2025-06-19T18:52:00+00:00
+[2025-06-19T18:51:28.212+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.104 seconds
+[2025-06-19T18:51:58.896+0000] {processor.py:157} INFO - Started process (PID=3938) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:51:58.897+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:51:58.899+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:51:58.898+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:51:58.931+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:51:58.963+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:51:58.963+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:51:58.996+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:51:58.996+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:50:00+00:00, run_after=2025-06-19T18:52:00+00:00
+[2025-06-19T18:51:59.025+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.135 seconds
+[2025-06-19T18:52:29.273+0000] {processor.py:157} INFO - Started process (PID=3993) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:52:29.274+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:52:29.276+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:52:29.275+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:52:29.313+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:52:29.356+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:52:29.355+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:52:29.400+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:52:29.399+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:52:00+00:00, run_after=2025-06-19T18:54:00+00:00
+[2025-06-19T18:52:29.432+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.167 seconds
+[2025-06-19T18:52:59.814+0000] {processor.py:157} INFO - Started process (PID=4048) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:52:59.815+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:52:59.817+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:52:59.816+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:52:59.840+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:52:59.868+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:52:59.867+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:52:59.895+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:52:59.895+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:52:00+00:00, run_after=2025-06-19T18:54:00+00:00
+[2025-06-19T18:52:59.920+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.110 seconds
+[2025-06-19T18:53:30.089+0000] {processor.py:157} INFO - Started process (PID=4104) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:53:30.090+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:53:30.091+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:53:30.091+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:53:30.113+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:53:30.138+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:53:30.138+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:53:30.164+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:53:30.164+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:52:00+00:00, run_after=2025-06-19T18:54:00+00:00
+[2025-06-19T18:53:30.187+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.102 seconds
+[2025-06-19T18:54:00.388+0000] {processor.py:157} INFO - Started process (PID=4159) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:54:00.389+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:54:00.390+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:54:00.390+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:54:00.415+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:54:00.442+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:54:00.442+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:54:00.468+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:54:00.468+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:52:00+00:00, run_after=2025-06-19T18:54:00+00:00
+[2025-06-19T18:54:00.492+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.109 seconds
+[2025-06-19T18:54:30.864+0000] {processor.py:157} INFO - Started process (PID=4214) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:54:30.865+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:54:30.866+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:54:30.866+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:54:30.893+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:54:30.922+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:54:30.921+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:54:30.953+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:54:30.952+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:54:00+00:00, run_after=2025-06-19T18:56:00+00:00
+[2025-06-19T18:54:30.980+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.122 seconds
+[2025-06-19T18:55:01.103+0000] {processor.py:157} INFO - Started process (PID=4269) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:55:01.104+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:55:01.105+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:55:01.105+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:55:01.127+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:55:01.153+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:55:01.153+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:55:01.181+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:55:01.181+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:54:00+00:00, run_after=2025-06-19T18:56:00+00:00
+[2025-06-19T18:55:01.206+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.107 seconds
+[2025-06-19T18:55:31.545+0000] {processor.py:157} INFO - Started process (PID=4325) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:55:31.546+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:55:31.547+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:55:31.547+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:55:31.570+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:55:31.597+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:55:31.596+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:55:31.623+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:55:31.623+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:54:00+00:00, run_after=2025-06-19T18:56:00+00:00
+[2025-06-19T18:55:31.648+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.107 seconds
+[2025-06-19T18:56:01.815+0000] {processor.py:157} INFO - Started process (PID=4378) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:56:01.816+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:56:01.818+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:56:01.817+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:56:01.848+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:56:01.880+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:56:01.880+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:56:01.914+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:56:01.914+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:56:00+00:00, run_after=2025-06-19T18:58:00+00:00
+[2025-06-19T18:56:01.946+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.137 seconds
+[2025-06-19T18:56:32.359+0000] {processor.py:157} INFO - Started process (PID=4433) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:56:32.360+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:56:32.362+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:56:32.361+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:56:32.387+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:56:32.413+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:56:32.413+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:56:32.442+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:56:32.442+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:56:00+00:00, run_after=2025-06-19T18:58:00+00:00
+[2025-06-19T18:56:32.473+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.118 seconds
+[2025-06-19T18:57:03.028+0000] {processor.py:157} INFO - Started process (PID=4488) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:57:03.029+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:57:03.031+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:57:03.030+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:57:03.058+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:57:03.084+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:57:03.084+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:57:03.114+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:57:03.113+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:56:00+00:00, run_after=2025-06-19T18:58:00+00:00
+[2025-06-19T18:57:03.138+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.115 seconds
+[2025-06-19T18:57:33.820+0000] {processor.py:157} INFO - Started process (PID=4543) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:57:33.821+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:57:33.822+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:57:33.822+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:57:33.846+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:57:33.873+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:57:33.872+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:57:33.902+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:57:33.902+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:56:00+00:00, run_after=2025-06-19T18:58:00+00:00
+[2025-06-19T18:57:33.927+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.111 seconds
+[2025-06-19T18:58:04.095+0000] {processor.py:157} INFO - Started process (PID=4598) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:58:04.096+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:58:04.098+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:58:04.098+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:58:04.137+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:58:04.164+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:58:04.163+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:58:04.209+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:58:04.209+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:58:00+00:00, run_after=2025-06-19T19:00:00+00:00
+[2025-06-19T18:58:04.243+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.154 seconds
+[2025-06-19T18:58:34.467+0000] {processor.py:157} INFO - Started process (PID=4660) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:58:34.469+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:58:34.471+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:58:34.470+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:58:34.498+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:58:34.523+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:58:34.522+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:58:34.550+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:58:34.549+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:58:00+00:00, run_after=2025-06-19T19:00:00+00:00
+[2025-06-19T18:58:34.572+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.111 seconds
+[2025-06-19T18:59:05.219+0000] {processor.py:157} INFO - Started process (PID=4715) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:59:05.220+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:59:05.222+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:59:05.221+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:59:05.264+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:59:05.299+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:59:05.298+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:59:05.342+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:59:05.342+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:58:00+00:00, run_after=2025-06-19T19:00:00+00:00
+[2025-06-19T18:59:05.379+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.165 seconds
+[2025-06-19T18:59:35.570+0000] {processor.py:157} INFO - Started process (PID=4771) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:59:35.571+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T18:59:35.573+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:59:35.572+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:59:35.601+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T18:59:35.626+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:59:35.626+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T18:59:35.652+0000] {logging_mixin.py:151} INFO - [2025-06-19T18:59:35.652+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T18:58:00+00:00, run_after=2025-06-19T19:00:00+00:00
+[2025-06-19T18:59:35.680+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.113 seconds
+[2025-06-19T19:00:06.348+0000] {processor.py:157} INFO - Started process (PID=4825) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:00:06.349+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:00:06.350+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:00:06.350+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:00:06.379+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:00:06.411+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:00:06.411+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:00:06.444+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:00:06.444+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:00:00+00:00, run_after=2025-06-19T19:02:00+00:00
+[2025-06-19T19:00:06.475+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.133 seconds
+[2025-06-19T19:00:36.599+0000] {processor.py:157} INFO - Started process (PID=4880) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:00:36.600+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:00:36.602+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:00:36.601+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:00:36.628+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:00:36.662+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:00:36.662+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:00:36.693+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:00:36.693+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:00:00+00:00, run_after=2025-06-19T19:02:00+00:00
+[2025-06-19T19:00:36.721+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.130 seconds
+[2025-06-19T19:01:06.883+0000] {processor.py:157} INFO - Started process (PID=4935) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:01:06.883+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:01:06.885+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:01:06.884+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:01:06.908+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:01:06.945+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:01:06.945+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:01:06.985+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:01:06.984+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:00:00+00:00, run_after=2025-06-19T19:02:00+00:00
+[2025-06-19T19:01:07.019+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.141 seconds
+[2025-06-19T19:01:37.146+0000] {processor.py:157} INFO - Started process (PID=4990) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:01:37.147+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:01:37.149+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:01:37.148+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:01:37.176+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:01:37.201+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:01:37.201+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:01:37.232+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:01:37.232+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:00:00+00:00, run_after=2025-06-19T19:02:00+00:00
+[2025-06-19T19:01:37.257+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.117 seconds
+[2025-06-19T19:02:08.151+0000] {processor.py:157} INFO - Started process (PID=5045) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:02:08.153+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:02:08.155+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:02:08.154+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:02:08.192+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:02:08.227+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:02:08.227+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:02:08.263+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:02:08.263+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:02:00+00:00, run_after=2025-06-19T19:04:00+00:00
+[2025-06-19T19:02:08.292+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.147 seconds
+[2025-06-19T19:02:38.435+0000] {processor.py:157} INFO - Started process (PID=5100) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:02:38.436+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:02:38.438+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:02:38.437+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:02:38.488+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:02:38.528+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:02:38.528+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:02:38.571+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:02:38.570+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:02:00+00:00, run_after=2025-06-19T19:04:00+00:00
+[2025-06-19T19:02:38.612+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.186 seconds
+[2025-06-19T19:03:09.525+0000] {processor.py:157} INFO - Started process (PID=5155) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:03:09.525+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:03:09.527+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:03:09.526+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:03:09.551+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:03:09.581+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:03:09.581+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:03:09.609+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:03:09.609+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:02:00+00:00, run_after=2025-06-19T19:04:00+00:00
+[2025-06-19T19:03:09.637+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.116 seconds
+[2025-06-19T19:03:39.773+0000] {processor.py:157} INFO - Started process (PID=5210) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:03:39.774+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:03:39.775+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:03:39.775+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:03:39.802+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:03:39.838+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:03:39.838+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:03:39.872+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:03:39.872+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:02:00+00:00, run_after=2025-06-19T19:04:00+00:00
+[2025-06-19T19:03:39.898+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.129 seconds
+[2025-06-19T19:04:10.538+0000] {processor.py:157} INFO - Started process (PID=5265) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:04:10.539+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:04:10.540+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:04:10.539+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:04:10.566+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:04:10.591+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:04:10.591+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:04:10.620+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:04:10.620+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:04:00+00:00, run_after=2025-06-19T19:06:00+00:00
+[2025-06-19T19:04:10.644+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.112 seconds
+[2025-06-19T19:04:40.795+0000] {processor.py:157} INFO - Started process (PID=5320) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:04:40.796+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:04:40.797+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:04:40.797+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:04:40.823+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:04:40.849+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:04:40.849+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:04:40.875+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:04:40.875+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:04:00+00:00, run_after=2025-06-19T19:06:00+00:00
+[2025-06-19T19:04:40.900+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.110 seconds
+[2025-06-19T19:05:11.668+0000] {processor.py:157} INFO - Started process (PID=5376) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:05:11.669+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:05:11.671+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:05:11.670+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:05:11.697+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:05:11.722+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:05:11.721+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:05:11.750+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:05:11.750+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:04:00+00:00, run_after=2025-06-19T19:06:00+00:00
+[2025-06-19T19:05:11.773+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.110 seconds
+[2025-06-19T19:05:42.253+0000] {processor.py:157} INFO - Started process (PID=5431) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:05:42.255+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:05:42.256+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:05:42.256+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:05:42.282+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:05:42.307+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:05:42.307+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:05:42.337+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:05:42.337+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:04:00+00:00, run_after=2025-06-19T19:06:00+00:00
+[2025-06-19T19:05:42.366+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.117 seconds
+[2025-06-19T19:06:12.915+0000] {processor.py:157} INFO - Started process (PID=5486) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:06:12.917+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:06:12.918+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:06:12.918+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:06:12.950+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:06:12.979+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:06:12.979+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:06:13.010+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:06:13.010+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:06:00+00:00, run_after=2025-06-19T19:08:00+00:00
+[2025-06-19T19:06:13.037+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.127 seconds
+[2025-06-19T19:06:43.414+0000] {processor.py:157} INFO - Started process (PID=5541) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:06:43.415+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:06:43.417+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:06:43.416+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:06:43.445+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:06:43.473+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:06:43.473+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:06:43.504+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:06:43.503+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:06:00+00:00, run_after=2025-06-19T19:08:00+00:00
+[2025-06-19T19:06:43.532+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.123 seconds
+[2025-06-19T19:07:14.155+0000] {processor.py:157} INFO - Started process (PID=5596) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:07:14.156+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:07:14.157+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:07:14.157+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:07:14.181+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:07:14.209+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:07:14.208+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:07:14.241+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:07:14.241+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:06:00+00:00, run_after=2025-06-19T19:08:00+00:00
+[2025-06-19T19:07:14.270+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.120 seconds
+[2025-06-19T19:07:44.824+0000] {processor.py:157} INFO - Started process (PID=5651) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:07:44.825+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:07:44.827+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:07:44.826+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:07:44.855+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:07:44.896+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:07:44.895+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:07:44.943+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:07:44.943+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:06:00+00:00, run_after=2025-06-19T19:08:00+00:00
+[2025-06-19T19:07:44.979+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.161 seconds
+[2025-06-19T19:08:15.419+0000] {processor.py:157} INFO - Started process (PID=5706) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:08:15.422+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:08:15.425+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:08:15.424+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:08:15.484+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:08:15.527+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:08:15.527+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:08:15.569+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:08:15.569+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:08:00+00:00, run_after=2025-06-19T19:10:00+00:00
+[2025-06-19T19:08:15.597+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.188 seconds
+[2025-06-19T19:08:45.741+0000] {processor.py:157} INFO - Started process (PID=5761) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:08:45.742+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:08:45.744+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:08:45.743+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:08:45.771+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:08:45.797+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:08:45.797+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:08:45.826+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:08:45.826+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:08:00+00:00, run_after=2025-06-19T19:10:00+00:00
+[2025-06-19T19:08:45.850+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.114 seconds
+[2025-06-19T19:09:16.496+0000] {processor.py:157} INFO - Started process (PID=5816) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:09:16.497+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:09:16.498+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:09:16.497+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:09:16.522+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:09:16.545+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:09:16.545+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:09:16.572+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:09:16.572+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:08:00+00:00, run_after=2025-06-19T19:10:00+00:00
+[2025-06-19T19:09:16.597+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.106 seconds
+[2025-06-19T19:09:47.033+0000] {processor.py:157} INFO - Started process (PID=5872) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:09:47.034+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:09:47.036+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:09:47.035+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:09:47.063+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:09:47.087+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:09:47.087+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:09:47.113+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:09:47.113+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:08:00+00:00, run_after=2025-06-19T19:10:00+00:00
+[2025-06-19T19:09:47.137+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.109 seconds
+[2025-06-19T19:10:17.617+0000] {processor.py:157} INFO - Started process (PID=5927) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:10:17.618+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:10:17.620+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:10:17.619+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:10:17.643+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:10:17.668+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:10:17.668+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:10:17.696+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:10:17.696+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:10:00+00:00, run_after=2025-06-19T19:12:00+00:00
+[2025-06-19T19:10:17.720+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.107 seconds
+[2025-06-19T19:10:48.027+0000] {processor.py:157} INFO - Started process (PID=5982) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:10:48.028+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:10:48.030+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:10:48.029+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:10:48.055+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:10:48.079+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:10:48.079+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:10:48.107+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:10:48.107+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:10:00+00:00, run_after=2025-06-19T19:12:00+00:00
+[2025-06-19T19:10:48.132+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.110 seconds
+[2025-06-19T19:11:18.353+0000] {processor.py:157} INFO - Started process (PID=6037) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:11:18.354+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:11:18.356+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:11:18.356+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:11:18.384+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:11:18.412+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:11:18.411+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:11:18.444+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:11:18.444+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:10:00+00:00, run_after=2025-06-19T19:12:00+00:00
+[2025-06-19T19:11:18.471+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.123 seconds
+[2025-06-19T19:11:48.889+0000] {processor.py:157} INFO - Started process (PID=6092) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:11:48.890+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:11:48.891+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:11:48.891+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:11:48.920+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:11:48.943+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:11:48.943+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:11:48.972+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:11:48.972+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:10:00+00:00, run_after=2025-06-19T19:12:00+00:00
+[2025-06-19T19:11:48.995+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.110 seconds
+[2025-06-19T19:12:19.280+0000] {processor.py:157} INFO - Started process (PID=6148) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:12:19.281+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:12:19.282+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:12:19.282+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:12:19.306+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:12:19.330+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:12:19.329+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:12:19.357+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:12:19.357+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:12:00+00:00, run_after=2025-06-19T19:14:00+00:00
+[2025-06-19T19:12:19.382+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.106 seconds
+[2025-06-19T19:12:49.581+0000] {processor.py:157} INFO - Started process (PID=6203) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:12:49.582+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:12:49.583+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:12:49.583+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:12:49.607+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:12:49.633+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:12:49.633+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:12:49.659+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:12:49.659+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:12:00+00:00, run_after=2025-06-19T19:14:00+00:00
+[2025-06-19T19:12:49.681+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.105 seconds
+[2025-06-19T19:13:20.159+0000] {processor.py:157} INFO - Started process (PID=6258) to work on /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:13:20.160+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_cassandra_bikes_dag.py for tasks to queue
+[2025-06-19T19:13:20.161+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:13:20.161+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:13:20.190+0000] {processor.py:839} INFO - DAG(s) dict_keys(['spark_cassandra_bikes_dag']) retrieved from /opt/airflow/dags/spark_cassandra_bikes_dag.py
+[2025-06-19T19:13:20.230+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:13:20.230+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-06-19T19:13:20.268+0000] {logging_mixin.py:151} INFO - [2025-06-19T19:13:20.267+0000] {dag.py:3722} INFO - Setting next_dagrun for spark_cassandra_bikes_dag to 2025-06-19T19:12:00+00:00, run_after=2025-06-19T19:14:00+00:00
+[2025-06-19T19:13:20.302+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_cassandra_bikes_dag.py took 0.150 seconds
